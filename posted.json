@@ -119,6 +119,16 @@
     "scheduled": "10:00",
     "trial": false
   },
+  "wow-red-spider": {
+    "images": 1,
+    "job": "wow_sat",
+    "media": "reel",
+    "media_id": "17967850086251231",
+    "permalink": "https://www.instagram.com/reel/DgS2es6hFdt/",
+    "posted_at": "2026-11-28T18:02:10+00:00",
+    "scheduled": "10:00",
+    "trial": false
+  },
   "wow-treasure-chest": {
     "images": 1,
     "job": "wow_tue",

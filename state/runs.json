@@ -673,5 +673,10 @@
     "at": "2026-11-28T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",
     "status": "skipped"
+  },
+  "2026-11-28:wow_sat": {
+    "at": "2026-11-28T10:00-08:00",
+    "detail": "https://www.instagram.com/reel/DgS2es6hFdt/",
+    "status": "posted"
   }
 }

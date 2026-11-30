@@ -749,6 +749,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-11-30:lookup": {
+    "at": "2026-11-30T11:00-08:00",
+    "detail": "https://www.instagram.com/reel/DgYHCp0MTFU/",
+    "status": "posted"
+  },
   "2026-11-30:skymap": {
     "at": "2026-11-30T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",

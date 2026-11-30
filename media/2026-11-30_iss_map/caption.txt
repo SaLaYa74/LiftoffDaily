@@ -1,0 +1,13 @@
+The International Space Station passes over 24 states tonight, high and bright. Find your time 🛰️
+
+✨ Bright pass (local time it's highest): California 6:17p, Colorado 5:42p, Delaware 6:10p, District of Columbia 6:10p, Idaho 5:40p, Illinois 5:08p, Indiana 6:08p, Kentucky 6:09p, Louisiana 6:46p, Maryland 6:10p, Michigan 6:08p, Montana 5:40p, New Mexico 5:43p, North Carolina 6:10p, Ohio 6:09p, Oklahoma 6:44p, Pennsylvania 6:10p, South Carolina 6:10p, Texas 6:45p, Utah 5:41p, Virginia 6:10p, West Virginia 6:09p, Wisconsin 5:07p, Wyoming 5:41p
+👀 Low pass: Alabama 5:09p, Alaska 5:09p, Arizona 7:18p, Arkansas 6:45p, Connecticut 6:10p, Florida 6:11p, Georgia 6:10p, Iowa 6:43p, Kansas 6:43p, Maine 6:10p, Massachusetts 6:10p, Minnesota 6:43p, Mississippi 6:46p, Missouri 6:44p, Nebraska 6:43p, Nevada 6:17p, New Hampshire 6:10p, New Jersey 6:10p, New York 6:10p, North Dakota 6:41p, Oregon 6:15p, Rhode Island 6:10p, South Dakota 6:42p, Tennessee 5:09p, Vermont 6:10p, Washington 6:14p
+
+Look for a steady, bright dot moving across the sky (no blinking). Clouds permitting!
+💬 Comment your state if you spot it 👇
+📤 Send this to someone who's never seen it. 🔔 Follow for the next flyover.
+
+How we made it: the station's brightest pass tonight from each state's 2020 Census center of population, while it's in sunlight and your sky is dark. Your exact time can differ by a minute or two depending on where you are.
+Source: CelesTrak orbital elements, checked against NASA's published ISS trajectory data (they agree within a fraction of a degree).
+Graphic: Liftoff Daily (our own map and night-sky art; state shapes from U.S. Census Bureau via us-atlas).
+#iss #spacestation #space #nightsky #astronomy

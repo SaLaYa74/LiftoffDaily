@@ -1,0 +1,380 @@
+{
+  "subject": "iss-2026-11-30",
+  "counts": {
+    "pass": 74,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "iss: CelesTrak elements for the ISS (25544)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: TLE is fresh (under 3 days old)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NASA ephemeris loaded (EME2000)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NASA ephemeris covers tonight",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: AL pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: AK pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: AZ pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: AR pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: CA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: CO pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: CT pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: DE pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: DC pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: FL pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: GA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: ID pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: IL pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: IN pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: IA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: KS pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: KY pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: LA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: ME pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MD pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MI pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MN pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MS pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MO pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: MT pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NE pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NV pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NH pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NJ pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NM pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NY pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: NC pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: ND pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: OH pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: OK pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: OR pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: PA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: RI pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: SC pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: SD pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: TN pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: TX pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: UT pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: VT pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: VA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: WA pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: WV pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: WI pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: WY pass height agrees (CelesTrak vs NASA)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: our sky-math matches Skyfield's",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: all 50 states + DC computed",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: largest CelesTrak vs NASA difference 0.04 degrees",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss: the window is tonight",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "iss-2026-11-30_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags max",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: cites its source",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: credits the visual",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

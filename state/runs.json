@@ -704,6 +704,11 @@
     "detail": "no G2+ storm watch for tonight (2026-11-29)",
     "status": "skipped"
   },
+  "2026-11-29:aurora_eve": {
+    "at": "2026-11-29T16:30-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-11-29)",
+    "status": "skipped"
+  },
   "2026-11-29:aurora_pm": {
     "at": "2026-11-29T13:00-08:00",
     "detail": "no G2+ storm watch for tonight (2026-11-29)",
@@ -720,7 +725,7 @@
     "status": "skipped"
   },
   "2026-11-29:lookup": {
-    "at": "2026-11-29T16:15-08:00",
+    "at": "2026-11-29T16:30-08:00",
     "detail": "Data source temporarily unavailable (<urlopen error [Errno 104] Connection reset by peer>); will retry",
     "status": "waiting"
   },

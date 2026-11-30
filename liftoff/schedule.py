@@ -36,6 +36,9 @@ JOBS = [
     # "Scale" format starts Tuesday noon. Same photo pipeline and hand-checked queue rules as Wow.
     # Nov 29 roundtable (owner: "the space page could use a little more frequent posting"; "Apply all"): Scale (39 views)
     # gives Tuesday to the weekly launch race chart (LL2, checked vs McDowell's GCAT log).
+    # Nov 29: space station over your state tonight (CelesTrak + NASA ephemeris must agree). Checks daily, posts only on
+    # nights with a bright pass over 12+ states, at most every 3 days (~2 a week).
+    Job("iss_map",     "reel_iss",         EVERY_DAY, "12:30", live=True, note="Reel: space station over your state tonight (map with local times)"),
     Job("launch_race", "reel_launch_race", (TUE,), "12:00", live=True, note="Reel: launch race, every orbital launch this year by who launched it"),
     Job("wow_sat",     "reel_wow",         (SAT,), "10:00", live=True, note="Reel: telescope image + 3 facts (hand-checked queue in liftoff/wow.py)"),
     # Nov 20 (owner): the weekly launch roundup (~100 views) is retired for posts on the day of big launches

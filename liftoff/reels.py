@@ -763,8 +763,77 @@ def reel_launch_race(out_dir, posted=None, now=None):
     return _post(key, mp4, cover, caption, rep)
 
 
+# ---------------------------------------------------------------- Space station over your state (Nov 29 roundtable)
+
+ISS_MIN_STATES = 12          # post only on nights with a bright pass over at least this many states
+ISS_GAP_DAYS = 3             # and at most one station map every 3 days
+ISS_COLORS = {"bright": ("#FFC94A", "#0B0F1A"), "low": ("#5B6B8C", "#FFFFFF"), "none": ("#262D3D", "#8A93A6")}
+
+
+def reel_iss(out_dir, posted=None, now=None):
+    """Tonight's brightest space station pass for every state (liftoff/iss.py: CelesTrak + NASA must agree)."""
+    import os
+    from . import iss as I
+    from . import skymap as M
+    from . import usmap as U
+    posted = posted or {}
+    now = now or datetime.now(timezone.utc)
+    today = now.astimezone(PT).date()
+    recent = [k for k in posted if k.startswith("iss-") and (today - date.fromisoformat(k[4:14])).days < ISS_GAP_DAYS]
+    if recent:
+        raise NoContent(f"Station map posted recently ({recent[-1]})")
+    if now.astimezone(PT).hour >= 15:            # East Coast passes start around 5pm ET: too late for a "tonight" map
+        raise NoContent("Too late in the day for tonight's station map")
+    key = f"iss-{today:%Y-%m-%d}"
+    rep = C.Report(key)
+    st, (t0, t1) = I.tonight(rep, now=now)
+    rep.require(t0.astimezone(PT).date() == today, "iss: the window is tonight", f"{t0} vs {today}")
+    if not rep.ok:
+        raise DataError("Station pass checks failed: " + "; ".join(i["detail"] for i in rep.blocked)[:400])
+    bright = sorted((v for v in st.values() if v["kind"] == "bright"), key=lambda v: v["name"])
+    low = sorted((v for v in st.values() if v["kind"] == "low"), key=lambda v: v["name"])
+    if len(bright) < ISS_MIN_STATES:
+        raise NoContent(f"Only {len(bright)} states get a bright pass tonight")
+    labels = {f: ((f"{v['abbr']} " if f in U.SMALL else "") + I.local_time(v)) if v["kind"] != "none" else v["abbr"]
+              for f, v in st.items()}
+    svg = M.map_svg({f: ISS_COLORS[v["kind"]] for f, v in st.items()}, labels)
+    legend = [(ISS_COLORS["bright"][0], "Bright pass", "climbs 40°+ up"), (ISS_COLORS["low"][0], "Low pass", "10-40° up"),
+              (ISS_COLORS["none"][0], "Not tonight", "")]
+    lay = "low"
+    beats = [
+        Beat(K.map_beat("Space station *tonight*", f"Bright pass over {len(bright)} states · find your time", svg, legend,
+                        chip="LOOK UP", note="Local time when it's highest · CelesTrak + NASA orbit data"), 7.0),
+        Beat(K.line("A *steady, bright dot*", sub="No blinking. It crosses the sky in a few minutes.", chip="HOW TO SPOT IT",
+                    layout=lay), 2.4),
+        Beat(K.send("Comment your state if you *spot it*", "Follow for the next flyover 🛰️", layout=lay), 2.2),
+    ]
+    os.makedirs(out_dir, exist_ok=True)
+    bg = _sky_bg(os.path.join(out_dir, "sky.jpg"), key)
+    mp4, cover = photo_reel(out_dir, key, bg, "", beats, seed=key, focus=((0.5, 0.45), (0.5, 0.4)), zoom=(1.0, 1.06), layout=lay)
+    fmt = lambda vs: ", ".join(f"{v['name']} {I.local_time(v)}" for v in vs) or "none"
+    caption = "\n".join([
+        f"The International Space Station passes over {len(bright)} states tonight, high and bright. Find your time 🛰️",
+        "",
+        f"✨ Bright pass (local time it's highest): {fmt(bright)}",
+        f"👀 Low pass: {fmt(low)}",
+        "",
+        "Look for a steady, bright dot moving across the sky (no blinking). Clouds permitting!",
+        "💬 Comment your state if you spot it 👇",
+        "📤 Send this to someone who's never seen it. 🔔 Follow for the next flyover.",
+        "",
+        "How we made it: the station's brightest pass tonight from each state's 2020 Census center of population, while "
+        "it's in sunlight and your sky is dark. Your exact time can differ by a minute or two depending on where you are.",
+        "Source: CelesTrak orbital elements, checked against NASA's published ISS trajectory data (they agree within a "
+        "fraction of a degree).",
+        "Graphic: Liftoff Daily (our own map and night-sky art; state shapes from U.S. Census Bureau via us-atlas).",
+        "#iss #spacestation #space #nightsky #astronomy",
+    ])
+    return _post(key, mp4, cover, caption, rep)
+
+
 BUILDERS["reel_wow"] = reel_wow
 BUILDERS["reel_scale"] = reel_scale
 BUILDERS["reel_launch_day"] = reel_launch_day
 BUILDERS["reel_sky_map"] = reel_sky_map
 BUILDERS["reel_launch_race"] = reel_launch_race
+BUILDERS["reel_iss"] = reel_iss

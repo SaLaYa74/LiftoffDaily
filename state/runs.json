@@ -725,7 +725,7 @@
     "status": "skipped"
   },
   "2026-11-29:lookup": {
-    "at": "2026-11-29T18:00-08:00",
+    "at": "2026-11-29T18:15-08:00",
     "detail": "Data source temporarily unavailable (<urlopen error [Errno 104] Connection reset by peer>); will retry",
     "status": "waiting"
   },

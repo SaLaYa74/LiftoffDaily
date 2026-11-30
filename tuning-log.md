@@ -158,3 +158,7 @@ year by who launched it (LL2, checked against Jonathan McDowell's GCAT log; firs
 **Parked:** "ISS over your state tonight" map. Needs the Skyfield library (installing it was blocked here) and uses
 NASA's public ISS ephemeris (OEM) as the second source vs CelesTrak's TLE. Waiting on the owner.
 **Deadline unchanged:** Dec 17 review after the Geminids map.
+
+**Update Nov 29 (later):** owner installed Skyfield; the ISS map is live (82cef9e). `iss_map` checks daily at 12:30 PT,
+posts on nights with a bright pass (40°+) over 12+ states, at most every 3 days. CelesTrak vs NASA ephemeris agreed
+within 0.05° on the first build (limit 2°). Liftoff now runs ~6-7 posts a week.

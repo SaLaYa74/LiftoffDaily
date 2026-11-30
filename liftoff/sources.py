@@ -12,6 +12,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
+from datetime import time as time_of_day
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "data", "cache")
@@ -109,6 +110,85 @@ def moon_day(day, lat=39.0, lon=-95.0, tz_name="America/Chicago"):
     sun = {m["phen"]: datetime.strptime(m["time"][:5], "%H:%M").time() for m in d.get("sundata", [])}
     return {"phase": d.get("curphase", ""), "lit": int(str(d.get("fracillum", "0")).rstrip("%") or 0),
             "rise": times.get("Rise"), "set": times.get("Set"), "sunset": sun.get("Set")}
+
+
+# Backup Moon sources, used only when USNO is unreachable (Nov 29-30, 2026 its whole site was down).
+# Same rule as USNO's two products: two independent computations that must agree.
+#   A) Skyfield with JPL's DE421 ephemeris, computed here (phase times, rise/set)
+#   B) JPL Horizons web service (illumination, rise/set at the same spot)
+
+def _sky_eph():
+    from skyfield.api import Loader
+    ld = Loader(os.path.join(CACHE, "skyfield"))
+    return ld.timescale(), ld("de421.bsp")
+
+
+def moon_phases_sky(start, count=8):
+    """Primary moon phases computed with Skyfield + DE421, in USNO's format: [(utc datetime, 'Full Moon'), ...]."""
+    from skyfield import almanac
+    ts, eph = _sky_eph()
+    names = ["New Moon", "First Quarter", "Full Moon", "Last Quarter"]
+    t0 = ts.utc(start.year, start.month, start.day)
+    t1 = ts.tt_jd(t0.tt + count * 7.5 + 8)
+    times, phases = almanac.find_discrete(t0, t1, almanac.moon_phases(eph))
+    return [(t.utc_datetime().replace(microsecond=0), names[p]) for t, p in zip(times, phases)][:count]
+
+
+def _local_day_utc(day, tz_name):
+    from zoneinfo import ZoneInfo
+    z = ZoneInfo(tz_name)
+    a = datetime.combine(day, datetime.min.time(), tzinfo=z).astimezone(timezone.utc)
+    b = datetime.combine(day + timedelta(days=1), datetime.min.time(), tzinfo=z).astimezone(timezone.utc)
+    return z, a, b
+
+
+def moon_rise_set_sky(day, lat=39.0, lon=-95.0, tz_name="America/Chicago"):
+    """Moonrise/moonset (local times) on one local date, computed with Skyfield + DE421."""
+    from skyfield import almanac
+    from skyfield.api import wgs84
+    ts, eph = _sky_eph()
+    z, a, b = _local_day_utc(day, tz_name)
+    f = almanac.risings_and_settings(eph, eph["moon"], wgs84.latlon(lat, lon))
+    times, ups = almanac.find_discrete(ts.from_datetime(a), ts.from_datetime(b), f)
+    out = {"rise": None, "set": None}
+    for t, up in zip(times, ups):
+        out["rise" if up else "set"] = t.utc_datetime().astimezone(z).time().replace(second=0, microsecond=0)
+    return out
+
+
+def _horizons_moon(q):
+    base = {"format": "json", "COMMAND": "'301'", "EPHEM_TYPE": "'OBSERVER'", "QUANTITIES": "'10'"}
+    r = _fetch("https://ssd.jpl.nasa.gov/api/horizons.api?" + urllib.parse.urlencode({**base, **q}),
+               ttl_min=7 * 24 * 60)["result"]
+    rows = []
+    for line in r[r.index("$$SOE") + 5:r.index("$$EOE")].strip().splitlines():
+        m = re.match(r"\s*(\d{4}-\w{3}-\d{2} \d{2}:\d{2})\s+(.*?)\s+([\d.]+)\s*$", line)
+        if m:
+            rows.append((datetime.strptime(m.group(1), "%Y-%b-%d %H:%M").replace(tzinfo=timezone.utc),
+                         m.group(2).strip(), float(m.group(3))))
+    return rows
+
+
+def moon_day_jpl(day, lat=39.0, lon=-95.0, tz_name="America/Chicago"):
+    """The Moon on one local date from JPL Horizons, shaped like moon_day():
+    lit % at 9pm local, waxing/waning from the illumination trend, local rise/set times."""
+    z, a, b = _local_day_utc(day, tz_name)
+    site = {"CENTER": "'coord@399'", "COORD_TYPE": "'GEODETIC'", "SITE_COORD": f"'{lon},{lat},0'"}
+    nine = datetime.combine(day, time_of_day(21, 0), tzinfo=z).astimezone(timezone.utc)
+    lit_rows = _horizons_moon({**site, "START_TIME": f"'{nine - timedelta(hours=12):%Y-%m-%d %H:%M}'",
+                               "STOP_TIME": f"'{nine:%Y-%m-%d %H:%M}'", "STEP_SIZE": "'12h'"})
+    rts = _horizons_moon({**site, "START_TIME": f"'{a:%Y-%m-%d %H:%M}'", "STOP_TIME": f"'{b:%Y-%m-%d %H:%M}'",
+                          "STEP_SIZE": "'1m'", "R_T_S_ONLY": "'TVH'"})
+    if len(lit_rows) < 2:
+        raise ValueError(f"Horizons returned {len(lit_rows)} illumination rows for {day}")
+    lit_then, lit_now = lit_rows[0][2], lit_rows[-1][2]
+    out = {"rise": None, "set": None, "lit": int(round(lit_now)),
+           "phase": ("Waxing" if lit_now > lit_then else "Waning") + (" Gibbous" if lit_now >= 50 else " Crescent")}
+    for t, flags, _ in rts:
+        key = "rise" if flags.endswith("r") else ("set" if flags.endswith("s") else None)
+        if key:
+            out[key] = t.astimezone(z).time().replace(second=0)
+    return out
 
 
 def moon_distance_km(when):

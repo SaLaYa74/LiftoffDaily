@@ -1,5 +1,6 @@
 """Liftoff Daily Reels. Every claim comes from liftoff.sources / liftoff.sky and passes its checks first."""
 import math
+import urllib.error
 from datetime import date, datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
 
@@ -12,6 +13,8 @@ from .video import Beat, photo_reel, video_checks
 
 PT = ZoneInfo("America/Los_Angeles")
 SYNODIC = 29.530589
+MOON_CREDIT = {"USNO": "US Naval Observatory",
+               "Skyfield+Horizons": "NASA JPL (Horizons and DE421 ephemeris)"}
 
 # Countdown arc for sky events: (days before the night, label). Big events get every stage, small ones two.
 ARC_BIG = [(42, "6 weeks"), (14, "2 weeks"), (7, "1 week"), (1, "tomorrow"), (0, "tonight")]
@@ -42,19 +45,35 @@ def _clock(t):
 def moon_on(night, rep):
     """The Moon on a viewing night, from two US Naval Observatory products that must agree:
     the phase calendar (we compute age and lit fraction) and the one-day almanac for the middle of the US
-    (lit fraction, moonrise/moonset). Returns (lit_pct, claim, sub, caption_note)."""
+    (lit fraction, moonrise/moonset). If USNO is down, Skyfield/DE421 and JPL Horizons instead.
+    Returns (lit_pct, claim, sub, caption_note, credit)."""
     when = datetime.combine(night + timedelta(days=1), time(3, 0), tzinfo=timezone.utc)    # ~9pm central
-    phases = S.moon_phases(night - timedelta(days=32), 10)
+    try:
+        phases = S.moon_phases(night - timedelta(days=32), 10)
+        today, tomorrow = S.moon_day(night), S.moon_day(night + timedelta(days=1))
+        src = "USNO"
+    except (urllib.error.URLError, TimeoutError, ConnectionError):
+        # USNO down: Skyfield/DE421 (computed here) for phase times, JPL Horizons for the night itself;
+        # their moonrise/moonset times must agree too.
+        phases = S.moon_phases_sky(night - timedelta(days=32), 10)
+        today, tomorrow = S.moon_day_jpl(night), S.moon_day_jpl(night + timedelta(days=1))
+        src = "Skyfield+Horizons"
+        for d, jpl in ((night, today), (night + timedelta(days=1), tomorrow)):
+            sky = S.moon_rise_set_sky(d)
+            for k in ("rise", "set"):
+                a, b = sky[k], jpl[k]
+                rep.require((a is None) == (b is None), f"moon: {k} {d} both sources", f"{a} vs {b}")
+                if a and b:
+                    C.agree(rep, f"moon: {k} {d}", a.hour * 60 + a.minute, b.hour * 60 + b.minute, 10, " min")
     news = [t for t, p in phases if p == "New Moon" and t <= when]
-    if not rep.require(bool(news), "moon: USNO new moon found", f"no new moon before {when:%Y-%m-%d}"):
-        raise DataError("USNO phases missing")
+    if not rep.require(bool(news), f"moon: {src} new moon found", f"no new moon before {when:%Y-%m-%d}"):
+        raise DataError(f"{src} phases missing")
     age = (when - news[-1]).total_seconds() / 86400
     lit_calc = 100 * (1 - math.cos(2 * math.pi * age / SYNODIC)) / 2
-    today, tomorrow = S.moon_day(night), S.moon_day(night + timedelta(days=1))
     C.agree(rep, "moon: lit %", lit_calc, today["lit"], 12, "%")
     waxing = age < SYNODIC / 2
     rep.require(("Waxing" in today["phase"] or "First" in today["phase"] or "New" in today["phase"]) == waxing
-                or "Full" in today["phase"], "moon: waxing/waning agrees with USNO", f"{today['phase']} at age {age:.1f}d")
+                or "Full" in today["phase"], f"moon: waxing/waning agrees with {src}", f"{today['phase']} at age {age:.1f}d")
     evening_set = today["set"] if today["set"] and today["set"].hour >= 12 else (
         tomorrow["set"] if tomorrow["set"] and tomorrow["set"].hour < 12 else None)
     evening_rise = today["rise"] if today["rise"] and today["rise"].hour >= 12 else (
@@ -74,7 +93,7 @@ def moon_on(night, rep):
     else:
         raise DataError(f"no clear moon story for {night} (age {age:.1f}d, {today})")
     rep.require(0 <= lit <= 100, "moon: lit fraction in range", f"{lit}")
-    return lit, claim, sub, note
+    return lit, claim, sub, note, MOON_CREDIT[src]
 
 
 # ---------------------------------------------------------------- Look Up: sky event countdown
@@ -117,7 +136,7 @@ def reel_lookup(out_dir, posted=None, today=None):
     rep.require(len(ev.sources) >= 2, "event: two independent sources", f"{ev.key} lists {len(ev.sources)}")
     rep.require(days - STAGE_GRACE[days] <= (ev.night - today).days <= days,
                 "event: countdown wording matches the date", f"{label} vs {(ev.night - today).days} days")
-    lit, moon, moon_sub, moon_note = moon_on(ev.night, rep)
+    lit, moon, moon_sub, moon_note, moon_credit = moon_on(ev.night, rep)
     photo = S.nasa_image(ev.photo)
     C.credit(rep, photo["credit"])
 
@@ -148,7 +167,7 @@ def reel_lookup(out_dir, posted=None, today=None):
         "",
         "📤 Send this to who you're watching with. 🔔 Follow for the night-of reminder.",
         "",
-        f"Source: {'; '.join(ev.sources)}. Moon: US Naval Observatory.",
+        f"Source: {'; '.join(ev.sources)}. Moon: {moon_credit}.",
         f"Photo: {ev.photo_note} ({photo['credit']}).",
         f"#{ev.name.lower()} #meteorshower #stargazing #space #astronomy",
     ])
@@ -185,7 +204,7 @@ def reel_sky_map(out_dir, posted=None, today=None, now=None):
     st = M.tonight(ev.night, (start, end), rep, now=now)
     if not rep.ok:
         raise DataError("Cloud forecasts failed checks: " + "; ".join(i["detail"] for i in rep.blocked)[:400])
-    lit, moon, moon_sub, moon_note = moon_on(ev.night, rep)
+    lit, moon, moon_sub, moon_note, moon_credit = moon_on(ev.night, rep)
     by = {v: sorted(st[f]["name"] for f in st if st[f]["verdict"] == v) for v in (M.CLEAR, M.TOSS, M.CLOUDY)}
     n = len(by[M.CLEAR])
     hrs = f"{_hr(start)}-{_hr(end)}"
@@ -228,7 +247,7 @@ def reel_sky_map(out_dir, posted=None, today=None, now=None):
         "(2020 Census), from two independent forecasts, the National Weather Service (sky cover) and MET Norway "
         f"(Locationforecast, CC BY 4.0). Clear = both say {M.CLEAR_MAX}% or less; clouded out = both say "
         f"{M.CLOUDY_MIN}% or more. Your exact spot can differ, so check your local forecast before you head out.",
-        f"Source: {'; '.join(ev.sources)}. Clouds: NWS, MET Norway. Moon: US Naval Observatory.",
+        f"Source: {'; '.join(ev.sources)}. Clouds: NWS, MET Norway. Moon: {moon_credit}.",
         "Graphic: Liftoff Daily (our own map and night-sky art; state shapes from U.S. Census Bureau via us-atlas).",
         f"#{ev.name.lower()} #meteorshower #stargazing #nightsky #astronomy",
     ])

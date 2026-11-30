@@ -148,3 +148,13 @@ other pages (everyone finds their own state on one screen, on the day it matters
 
 **Deadline (owner agreed):** Thu Dec 17 review. Still flat after the Geminids map → big moments only (skymap, aurora,
 launch day, Look Up); Scale and Wow retired.
+
+## 2026-11-29: weekly review (owner: "the space page could use a little more frequent posting"; "Apply all")
+
+**Numbers (7 days):** followers 8 → 11; 4 posts: Wow 98 and 126, Scale 39, Shenzhou launch day 14.
+
+**Changed (6f388fc):** weekly launch race chart (`launch_race`, Tue 12:00) replaces Scale: every orbital launch this
+year by who launched it (LL2, checked against Jonathan McDowell's GCAT log; first build: SpaceX 129 of 280).
+**Parked:** "ISS over your state tonight" map. Needs the Skyfield library (installing it was blocked here) and uses
+NASA's public ISS ephemeris (OEM) as the second source vs CelesTrak's TLE. Waiting on the owner.
+**Deadline unchanged:** Dec 17 review after the Geminids map.

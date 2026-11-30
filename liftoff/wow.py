@@ -168,4 +168,19 @@ QUEUE = [
          "Astronomers think it was an interaction with a smaller satellite galaxy."),
         "ESA/Hubble Picture of the Week potw2549a (Dec 8, 2025)",
         "#hubble #space #galaxies #astronomy #stars"),
+    # Added 2026-11-30 (Jarvis). Every fact from the ESA/Hubble release text (potw2548a, Dec 1, 2025).
+    Wow("ngc1792-star-storm", ("esa", "https://esahubble.org/images/potw2548a/", "A storm of new stars"),
+        "This galaxy is a *star storm*", "Hubble's deeper look at NGC 1792",
+        (("Over *50 million* light-years away", "A starburst spiral galaxy in Columba, the Dove", "WHERE"),
+         ("The red glow marks *newborn stars*", "Hydrogen clouds lit up by their ultraviolet light", "LOOK CLOSER"),
+         ("A *bigger neighbor* stirred it up", "NGC 1808's gravity is thought to fuel the frenzy", "WAIT, WHAT?")),
+        "Send this to someone who *loves a storm*",
+        ("This is NGC 1792, a starburst spiral galaxy over 50 million light-years away in the constellation Columba "
+         "(the Dove). It is a powerhouse of star formation and surprisingly luminous for its mass.",
+         "The red patches in its arms are dense hydrogen clouds where stars form; the young stars' ultraviolet light "
+         "makes the gas glow a particular red (H-alpha), a tell-tale sign of new stars.",
+         "Astronomers believe the gravitational pull of a larger neighbour, NGC 1808, stirred up this galaxy's gas, "
+         "setting off a torrent of star formation. This image adds new Hubble data collected throughout 2025."),
+        "ESA/Hubble Picture of the Week potw2548a (Dec 1, 2025)",
+        "#hubble #space #galaxies #astronomy #stars"),
 ]

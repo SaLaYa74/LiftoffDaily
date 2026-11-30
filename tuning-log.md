@@ -162,3 +162,21 @@ NASA's public ISS ephemeris (OEM) as the second source vs CelesTrak's TLE. Waiti
 **Update Nov 29 (later):** owner installed Skyfield; the ISS map is live (82cef9e). `iss_map` checks daily at 12:30 PT,
 posts on nights with a bright pass (40°+) over 12+ states, at most every 3 days. CelesTrak vs NASA ephemeris agreed
 within 0.05° on the first build (limit 2°). Liftoff now runs ~6-7 posts a week.
+
+## 2026-11-30: Monday review (queue upkeep only)
+
+**Numbers (7 days):** followers 11 (8 a week ago); 3 posts: Wow 126 views / 114 reach, Scale 39, Shenzhou launch day 14.
+Average watch 2.5-3.5 s. The ISS map went live Nov 29 and hasn't had a qualifying night yet.
+
+**Changed:** nothing in the format mix (yesterday's review already swapped Scale for the launch race and added the ISS map;
+judging them needs posts first). Wow queue was down to 3 unposted, so added `ngc1792-star-storm` (ESA/Hubble potw2548a,
+Dec 1, 2025): every fact matches the release text (over 50 million light-years, Columba, starburst, H-alpha red = new
+stars, neighbor NGC 1808 "believed" to stir it up). Test build: 8/8 checks pass, all frames fit (first hook overflowed and
+was shortened to "This galaxy is a *star storm*").
+
+**Sky queue:** stocked through Quadrantids (Jan 3) and the Dec 23 supermoon. No major shower until the Lyrids (April); the
+Ursids (Dec 21-22) are minor and wash out near full moon, so not added. Mars opposition (Feb 2027) is the next candidate
+once a planet kind exists. USNO is still down: if it's down on Dec 14, move the supermoon countdown to the Skyfield/Horizons
+fallback (radar note).
+
+**Watch:** first launch_race (Tue Dec 1), first ISS map, Wow Sat Dec 5 (m77-beacon). Dec 17 keep-or-cut review unchanged.

@@ -245,3 +245,30 @@ def nasa_image(nasa_id):
         raise ValueError(f"{nasa_id}: can't confirm a NASA credit (photographer {who!r})")
     return {"path": path, "credit": credit, "title": item.get("title", ""), "description": item.get("description", ""),
             "date": (item.get("date_created") or "")[:10], "nasa_id": nasa_id}
+
+
+# ---------------------------------------------------------------- launch race (Nov 29 roundtable)
+
+def launches_year(year):
+    """Every Launch Library 2 launch with NET in `year` so far (3-4 calls, cached 3 hours)."""
+    q = {"net__gte": f"{year}-01-01T00:00:00Z", "net__lt": f"{year + 1}-01-01T00:00:00Z", "limit": 100,
+         "mode": "normal", "ordering": "net"}
+    url, out, n = "https://ll.thespacedevs.com/2.3.0/launches/previous/?" + urllib.parse.urlencode(q), [], 0
+    while url and n < 6:
+        d = _fetch(url, ttl_min=180)
+        out += d.get("results", [])
+        url, n = d.get("next"), n + 1
+    return out
+
+
+def gcat_launches(year):
+    """Jonathan McDowell's GCAT launch log, `year` rows: [dict(tag, lv, code, date)] (cached 12 hours)."""
+    raw = _fetch("https://planet4589.org/space/gcat/tsv/launch/launch.tsv", ttl_min=12 * 60, raw=True, timeout=120)
+    out = []
+    for line in raw.decode("utf-8", "replace").splitlines():
+        if not line.startswith(str(year)):
+            continue
+        c = line.split("\t")
+        if len(c) > 26:
+            out.append({"tag": c[0].strip(), "date": c[2].strip(), "lv": c[3].strip(), "code": c[26].strip()})
+    return out

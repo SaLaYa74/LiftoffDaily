@@ -34,7 +34,9 @@ JOBS = [
     # Nov 14: Wow drops to once a week (78 reach, ~3 s watch vs Look Up's 145 reach and shares); Saturday kept.
     # Nov 23 (Jarvis): Liftoff posted only 2 Reels in the last 7 days (sky calendar gap until Nov 29), so the planned
     # "Scale" format starts Tuesday noon. Same photo pipeline and hand-checked queue rules as Wow.
-    Job("scale_tue",   "reel_scale",       (TUE,), "12:00", live=True, note="Reel: size comparison on a NASA photo (hand-checked queue in liftoff/scale.py)"),
+    # Nov 29 roundtable (owner: "the space page could use a little more frequent posting"; "Apply all"): Scale (39 views)
+    # gives Tuesday to the weekly launch race chart (LL2, checked vs McDowell's GCAT log).
+    Job("launch_race", "reel_launch_race", (TUE,), "12:00", live=True, note="Reel: launch race, every orbital launch this year by who launched it"),
     Job("wow_sat",     "reel_wow",         (SAT,), "10:00", live=True, note="Reel: telescope image + 3 facts (hand-checked queue in liftoff/wow.py)"),
     # Nov 20 (owner): the weekly launch roundup (~100 views) is retired for posts on the day of big launches
     # (Starship, Artemis, crewed, New Glenn, Falcon Heavy, NASA science). Morning check for today; afternoon check

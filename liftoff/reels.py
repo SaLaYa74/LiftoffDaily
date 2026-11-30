@@ -673,7 +673,98 @@ def _queue_reel(out_dir, posted, queue, prefix, chip, where):
     return _post(key, mp4, cover, caption, rep)
 
 
+# ---------------------------------------------------------------- Launch race (Nov 29 roundtable, owner: "Apply all")
+
+CN_LV = ("Chang Zheng", "Lijian", "Jielong", "Zhuque", "Kuaizhou", "Gushenxing", "Yinli", "Tianlong", "Hyperbola",
+         "Ceres", "Kinetica", "Pallas", "Nebula", "Gravity", "Shuang Quxian", "Kaitian", "Hyperbola")
+RU_LV = ("Soyuz", "Angara", "Proton", "Rokot", "Zenit")
+RACE_COLORS = {"SpaceX": "#FFC94A", "China": "#EF4444", "Rocket Lab": "#E5E7EB", "Russia": "#60A5FA",
+               "Rest of USA": "#A78BFA", "Europe": "#34D399", "India": "#FB923C", "Japan": "#F472B6", "Others": "#94A3B8"}
+
+
+def _race_group(r):
+    lsp = (r.get("launch_service_provider") or {}).get("name") or ""
+    cc = (((r.get("pad") or {}).get("country") or {}).get("alpha_2_code") or "")
+    if lsp == "SpaceX":
+        return "SpaceX"
+    if lsp == "Rocket Lab":
+        return "Rocket Lab"
+    if cc == "CN":
+        return "China"
+    if cc in ("RU", "KZ") or "Russia" in lsp or lsp in ("Khrunichev State Research and Production Space Center", "RKK Energiya"):
+        return "Russia"
+    if cc == "US":
+        return "Rest of USA"
+    if cc in ("GF", "FR", "DE", "IT", "NO", "SE", "GB", "ES", "PT"):
+        return "Europe"
+    if cc == "IN":
+        return "India"
+    if cc == "JP":
+        return "Japan"
+    return "Others"
+
+
+def reel_launch_race(out_dir, posted=None, now=None):
+    """Weekly: every orbital launch attempt this year, by who launched it. Launch Library 2, cross-checked against
+    Jonathan McDowell's GCAT launch log (total and the four biggest groups must agree within a few launches; GCAT and
+    LL2 classify a handful of edge cases differently)."""
+    import os
+    from collections import Counter
+    posted = posted or {}
+    now = now or datetime.now(timezone.utc)
+    y, w, _ = now.astimezone(PT).isocalendar()
+    key = f"launchrace-{y}-w{w:02d}"
+    if key in posted:
+        raise NoContent("Launch race already posted this week")
+    rep = C.Report(key)
+    ll = [r for r in S.launches_year(y)
+          if (((r.get("mission") or {}).get("orbit") or {}).get("abbrev") != "Sub")
+          and ((r.get("status") or {}).get("abbrev") in ("Success", "Failure", "Partial Failure"))]
+    gc = [g for g in S.gcat_launches(y) if g["code"].startswith("O")]
+    ll_g = Counter(_race_group(r) for r in ll)
+    gfam = lambda g: ("SpaceX" if g["lv"].startswith(("Falcon", "Starship")) else "Rocket Lab" if g["lv"].startswith(("Electron", "Neutron"))
+                      else "China" if g["lv"].startswith(CN_LV) else "Russia" if g["lv"].startswith(RU_LV) else "x")
+    gc_g = Counter(gfam(g) for g in gc)
+    rep.require(len(ll) >= 20 and abs(len(ll) - len(gc)) <= 3, "launches: LL2 total matches McDowell's log",
+                f"LL2 {len(ll)} vs GCAT {len(gc)}")
+    for k in ("SpaceX", "China", "Rocket Lab", "Russia"):
+        rep.require(abs(ll_g[k] - gc_g[k]) <= 3, f"launches: {k} count matches McDowell's log", f"LL2 {ll_g[k]} vs GCAT {gc_g[k]}")
+    fails = sum(1 for r in ll if (r.get("status") or {}).get("abbrev") != "Success")
+    if not rep.ok:
+        raise DataError("Launch counts disagree: " + "; ".join(i["detail"] for i in rep.blocked))
+    total, sx = len(ll), ll_g["SpaceX"]
+    rest = total - sx
+    order = [k for k, _ in ll_g.most_common() if k != "Others"] + (["Others"] if ll_g["Others"] else [])
+    items = [(k, ll_g[k], RACE_COLORS[k]) for k in order]
+    big = "SpaceX vs. *everyone*"
+    small = f"Orbital launches in {y} · {total} so far"
+    lay = "low"
+    beats = [Beat(K.bars_beat(big, small, items, chip="LAUNCH RACE",
+                              note=f"Launch Library 2 · checked vs Jonathan McDowell's log · thru {now.astimezone(PT):%b} {now.astimezone(PT).day}"), 7.0),
+             Beat(K.send(f"SpaceX: *{sx}*. Everyone else: *{rest}*.", "Follow for the weekly launch race 🚀", layout=lay), 2.4)]
+    os.makedirs(out_dir, exist_ok=True)
+    bg = _sky_bg(os.path.join(out_dir, "sky.jpg"), key)
+    mp4, cover = photo_reel(out_dir, key, bg, "", beats, seed=key, focus=((0.5, 0.45), (0.5, 0.4)), zoom=(1.0, 1.06), layout=lay)
+    lines = "\n".join(f"{'🥇🥈🥉'[i] if i < 3 else '•'} {k}: {v}" for i, (k, v, _) in enumerate(items))
+    caption = "\n".join([
+        f"SpaceX has launched {sx} rockets to orbit in {y}. The rest of the planet combined: {rest}. 🚀",
+        "",
+        lines,
+        "",
+        f"That's {100 * sx / total:.0f}% of every orbital launch on Earth this year ({fails} of the {total} failed).",
+        "Who catches up first? 👇",
+        "📤 Send this to the friend who says China's winning the space race.",
+        "",
+        "Source: The Space Devs' Launch Library 2, cross-checked against Jonathan McDowell's GCAT launch log. Orbital "
+        "launch attempts only (suborbital flights left out). Rocket Lab launches from New Zealand and the U.S.",
+        "Graphic: Liftoff Daily (our own chart and night-sky art).",
+        "#spacex #rocketlaunch #space #china #rocketlab",
+    ])
+    return _post(key, mp4, cover, caption, rep)
+
+
 BUILDERS["reel_wow"] = reel_wow
 BUILDERS["reel_scale"] = reel_scale
 BUILDERS["reel_launch_day"] = reel_launch_day
 BUILDERS["reel_sky_map"] = reel_sky_map
+BUILDERS["reel_launch_race"] = reel_launch_race

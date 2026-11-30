@@ -117,3 +117,22 @@ def map_beat(big, small, svg, legend, chip="", note=""):
                  f'<div>{chip_html}<div class="claim" style="font-size:{size}px">{mark(big)}</div>{small_html}</div>'
                  f'<div style="margin:34px 0 0 -36px;background:rgba(4,6,14,.62);border-radius:28px;padding:22px 18px 22px">'
                  f'{svg}<div style="display:flex;gap:16px;margin-top:14px;padding:0 8px">{keys}</div>{note_html}</div></div>')
+
+
+def bars_beat(big, small, items, chip="", note=""):
+    """Leaderboard (Nov 29): headline up top, horizontal bars in a dark panel. items: [(label, value, color)]."""
+    chip_html = f'<div class="chip">{escape(chip)}</div>' if chip else ""
+    small_html = f'<div class="sub" style="font-size:44px;margin-top:18px">{mark(small)}</div>' if small else ""
+    size = 116 if len(big) <= 30 else 100
+    top = max(v for _, v, _ in items) or 1
+    rows = "".join(
+        f'<div style="display:flex;align-items:center;gap:18px;margin:12px 0"><div style="width:250px;flex:none;'
+        f'font-weight:700;font-size:36px;text-align:right">{escape(lab)}</div><div style="flex:1;display:flex;'
+        f'align-items:center;gap:14px"><div style="height:54px;border-radius:10px;width:{max(1.5, 100 * v / top):.1f}%;'
+        f'background:{col}"></div><div class="claim" style="font-size:52px">{v}</div></div></div>'
+        for lab, v, col in items)
+    note_html = f'<div style="font-size:24px;opacity:.75;margin-top:14px">{escape(note)}</div>' if note else ""
+    return _page(f'<div style="position:absolute;top:215px;left:60px;right:96px;display:flex;flex-direction:column">'
+                 f'<div>{chip_html}<div class="claim" style="font-size:{size}px">{mark(big)}</div>{small_html}</div>'
+                 f'<div style="margin:34px 0 0 -36px;background:rgba(4,6,14,.62);border-radius:28px;padding:24px 26px">'
+                 f'{rows}{note_html}</div></div>')

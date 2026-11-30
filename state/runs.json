@@ -714,6 +714,11 @@
     "detail": "no G2+ storm watch for tonight (2026-11-29)",
     "status": "skipped"
   },
+  "2026-11-29:iss_map": {
+    "at": "2026-11-29T18:30-08:00",
+    "detail": "Too late in the day for tonight's station map",
+    "status": "skipped"
+  },
   "2026-11-29:launch_day_am": {
     "at": "2026-11-29T07:00-08:00",
     "detail": "No big launch in the next 21 hours.",
@@ -725,7 +730,7 @@
     "status": "skipped"
   },
   "2026-11-29:lookup": {
-    "at": "2026-11-29T18:15-08:00",
+    "at": "2026-11-29T18:30-08:00",
     "detail": "Data source temporarily unavailable (<urlopen error [Errno 104] Connection reset by peer>); will retry",
     "status": "waiting"
   },

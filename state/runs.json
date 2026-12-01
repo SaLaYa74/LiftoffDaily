@@ -789,6 +789,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-01:launch_race": {
+    "at": "2026-12-01T12:00-08:00",
+    "detail": "https://www.instagram.com/reel/DgayrgaoPoe/",
+    "status": "posted"
+  },
   "2026-12-01:lookup": {
     "at": "2026-12-01T11:00-08:00",
     "detail": "no sky-event countdown due today",

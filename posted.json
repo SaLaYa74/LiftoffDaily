@@ -19,6 +19,16 @@
     "scheduled": "07:00",
     "trial": false
   },
+  "launchrace-2026-w49": {
+    "images": 1,
+    "job": "launch_race",
+    "media": "reel",
+    "media_id": "18652815067004708",
+    "permalink": "https://www.instagram.com/reel/DgayrgaoPoe/",
+    "posted_at": "2026-12-01T20:02:57+00:00",
+    "scheduled": "12:00",
+    "trial": false
+  },
   "launchweek-2026-w46": {
     "images": 1,
     "job": "launch_week",

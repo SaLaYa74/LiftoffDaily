@@ -829,6 +829,11 @@
     "detail": "no G2+ storm watch for tonight (2026-12-02)",
     "status": "skipped"
   },
+  "2026-12-02:aurora_pm": {
+    "at": "2026-12-02T13:00-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-02)",
+    "status": "skipped"
+  },
   "2026-12-02:iss_map": {
     "at": "2026-12-02T12:30-08:00",
     "detail": "Station map posted recently (iss-2026-11-30)",

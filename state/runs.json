@@ -910,9 +910,9 @@
     "status": "skipped"
   },
   "2026-12-04:iss_map": {
-    "at": "2026-12-04T12:30-08:00",
-    "detail": "Data source temporarily unavailable (HTTP Error 503: Service Unavailable); will retry",
-    "status": "waiting"
+    "at": "2026-12-04T12:45-08:00",
+    "detail": "Only 0 states get a bright pass tonight",
+    "status": "skipped"
   },
   "2026-12-04:launch_day_am": {
     "at": "2026-12-04T07:00-08:00",

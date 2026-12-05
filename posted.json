@@ -129,6 +129,16 @@
     "scheduled": "10:00",
     "trial": false
   },
+  "wow-m77-beacon": {
+    "images": 1,
+    "job": "wow_sat",
+    "media": "reel",
+    "media_id": "18110940797346876",
+    "permalink": "https://www.instagram.com/reel/Dgk4H06xzgC/",
+    "posted_at": "2026-12-05T18:02:53+00:00",
+    "scheduled": "10:00",
+    "trial": false
+  },
   "wow-n159-cauldron": {
     "images": 1,
     "job": "wow_sat",

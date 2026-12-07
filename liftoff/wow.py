@@ -183,4 +183,19 @@ QUEUE = [
          "setting off a torrent of star formation. This image adds new Hubble data collected throughout 2025."),
         "ESA/Hubble Picture of the Week potw2548a (Dec 1, 2025)",
         "#hubble #space #galaxies #astronomy #stars"),
+    # ---- added 2026-12-07 (Jarvis Monday review); every fact checked against the linked ESA/Hubble release text ----
+    Wow("ngc4394-milky-way-twin", ("esa", "https://esahubble.org/images/potm2611a/", "New view of NGC 4394 raises the bar"),
+        "Our galaxy may look *like this*", "Hubble's new view of NGC 4394",
+        (("About *55 million* light-years away", "One of 1,000+ galaxies in the Virgo Cluster", "WHERE"),
+         ("That straight streak is a *bar of stars*", "About 65% of nearby spirals have one", "LOOK CLOSER"),
+         ("Bars may be a *passing phase*", "As they grow massive, they can become unstable", "WAIT, WHAT?")),
+        "Send this to someone who's never seen *home from outside*",
+        ("This is NGC 4394, a barred spiral galaxy about 55 million light-years away in the constellation Coma "
+         "Berenices. It's one of more than 1,000 galaxies in the Virgo Cluster, the galaxy cluster closest to us.",
+         "Astronomers think it closely resembles what our own Milky Way would look like if we could see it face-on: "
+         "spiral arms plus a straight central bar of stars. An estimated 65% of nearby spiral galaxies have a bar.",
+         "Bars are more common today than they were several billion years ago, but research suggests they may be "
+         "temporary: as a bar becomes more massive, it can itself become unstable."),
+        "ESA/Hubble Picture of the Month potm2611a (Nov 24, 2026)",
+        "#hubble #space #galaxies #milkyway #astronomy"),
 ]

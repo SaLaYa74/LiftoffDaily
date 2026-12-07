@@ -180,3 +180,15 @@ once a planet kind exists. USNO is still down: if it's down on Dec 14, move the 
 fallback (radar note).
 
 **Watch:** first launch_race (Tue Dec 1), first ISS map, Wow Sat Dec 5 (m77-beacon). Dec 17 keep-or-cut review unchanged.
+
+## 2026-12-07 (Mon, Jarvis review: queue upkeep)
+
+**Numbers (7 days):** followers 12 (11 a week ago). Look Up 119 views / 2 saves / 2 shares (Sun) and 136; launch race
+158 / 5.3 s watch; ISS map 116; Wow 52 (6.4 s watch). Every post still sits at the ~100 test audience.
+**Health:** USNO is back up (HTTP 200), so the Dec 23 supermoon countdown has its primary source again.
+**Changed:** Wow queue was at 3 unposted (rule: 4). Added `ngc4394-milky-way-twin` (ESA/Hubble potm2611a, Nov 24,
+2026): "Our galaxy may look like this". Every fact matches the release text (about 55 million light-years, Coma
+Berenices, one of 1,000+ Virgo Cluster galaxies, closely resembles a face-on Milky Way, ~65% of nearby spirals have
+a bar, bars may be temporary). Test build: 19/19 checks pass; frames fit with no overflow.
+**Sky queue:** stocked through the Quadrantids (Jan 3) and the Dec 23 supermoon; nothing major again until April.
+**Watch:** Geminids map Sun Dec 13. Keep-or-cut review Thu Dec 17 stays as agreed.

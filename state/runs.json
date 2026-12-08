@@ -1099,6 +1099,11 @@
     "detail": "no sky-event countdown due today",
     "status": "skipped"
   },
+  "2026-12-08:roman": {
+    "at": "2026-12-08T14:00-08:00",
+    "detail": "https://www.instagram.com/reel/DgtB39GBvmD/",
+    "status": "posted"
+  },
   "2026-12-08:skymap": {
     "at": "2026-12-08T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",

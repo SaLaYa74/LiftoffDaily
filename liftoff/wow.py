@@ -25,6 +25,28 @@ class Wow:
 
 
 QUEUE = [
+    # ---- added 2026-12-08 (radar): Roman's first images (Dec 7). Numbers (300 million stars, 28 fields of view) appear
+    # in both NASA's release 26-101 and the science.nasa.gov image article; the black hole and focus lines are from the
+    # article. reel_roman posts it Dec 8-9; if it never posts, Saturday's Wow takes it.
+    Wow("roman-milky-way-heart",
+        ("nasa_sci", "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+         "NASA's Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+         "/content/dam/science/missions/rst/science/first-images/galactic-center/GalaxyCenter.png"),
+        "This is the *heart* of our galaxy", "One of the first images from NASA's new Roman telescope",
+        (("*300 million* stars in one picture", "28 of Roman's views stitched together", "WHAT YOU'RE SEEING"),
+         ("A *monster black hole* hides in the middle", "Unseen, at the very core of the Milky Way", "LOOK CLOSER"),
+         ("And it's *not even in focus* yet", "Taken before the telescope was fine-tuned", "WAIT, WHAT?")),
+        "Send this to someone who needs *perspective*",
+        ("NASA released the first images from the Nancy Grace Roman Space Telescope on Dec. 7. This one looks into "
+         "the crowded core of our own Milky Way.",
+         "The mosaic holds 300 million stars and stitches together 28 of Roman's fields of view. A monster black "
+         "hole lurks unseen at the very center.",
+         "Roman's senior project scientist calls it the telescope's \"bleary-eyed view\": it was taken before Roman's focus was "
+         "precisely tuned. Roman will keep coming back to this region to hunt for planets."),
+        "NASA release 26-101, first images from the Nancy Grace Roman Space Telescope (Dec 7, 2026), and NASA's "
+        "Roman galactic center image article",
+        "#nasa #romantelescope #milkyway #space #astronomy",
+        layout="high", focus=((0.5, 0.5), (0.5, 0.48)), zoom=(1.0, 1.3), credit_as="NASA, STScI, Caltech/IPAC"),
     Wow("cosmic-cliffs", ("nasa", "carina_nebula"),
         "These aren't *mountains*", "Webb photographed this, 7,600 light-years away",
         (("It's the edge of a giant *star nursery*", "NGC 3324, in the Carina Nebula", "WHAT YOU'RE SEEING"),

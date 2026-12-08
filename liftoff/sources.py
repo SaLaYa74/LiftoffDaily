@@ -294,6 +294,34 @@ def esa_image(page_url, expected_title):
     return {"path": path, "credit": credit, "title": title}
 
 
+def nasa_science_image(page_url, expected_title, asset_path, width=3840):
+    """Dec 8: an image from a science.nasa.gov release page (NASA, public domain), for new releases that aren't in the
+    NASA Image Library yet (e.g. Roman's first images). The page's <h1> must match what we wrote about, the image's
+    asset path must appear on that page, and the page's credit for it must start with NASA. We download NASA's own
+    resized rendition (same picture, `width` px wide) instead of the ~100 MB original."""
+    import html as H
+    if not page_url.startswith("https://science.nasa.gov/") or not asset_path.startswith("/content/dam/science/"):
+        raise ValueError(f"{page_url}: not a science.nasa.gov page / asset")
+    page = _fetch(page_url, ttl_min=24 * 60, raw=True).decode("utf-8", "replace")
+    title = H.unescape(re.sub(r"<[^>]+>", "", (re.search(r"<h1[^>]*>(.*?)</h1>", page, re.S) or [None, ""])[1])).strip()
+    if title.replace("’", "'").lower() != expected_title.replace("’", "'").lower():
+        raise ValueError(f"{page_url}: page title {title!r} != {expected_title!r}")
+    if asset_path not in page:
+        raise ValueError(f"{page_url}: image {asset_path} is not on the page")
+    text = re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", page)))
+    m = re.search(r"(NASA, STScI[^;.]*)[;.]", text) or re.search(r"Credit:\s*(NASA[^;.]*)", text)
+    if not m:
+        raise ValueError(f"{page_url}: can't confirm a NASA credit")
+    credit = m.group(1).strip()
+    url = "https://assets.science.nasa.gov/dynamicimage/assets" + asset_path[len("/content/dam"):] + f"?w={width}"
+    path = os.path.join(ROOT, "assets", "cache", f"{os.path.splitext(os.path.basename(asset_path))[0]}_w{width}.png")
+    if not os.path.exists(path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "wb") as f:
+            f.write(_fetch(url, ttl_min=0, raw=True, timeout=180))
+    return {"path": path, "credit": credit, "title": title}
+
+
 def nasa_image(nasa_id):
     """A NASA Image & Video Library photo: downloads the biggest file once, returns its path + credit.
     NASA media is public domain, but some photos are third-party; we only accept NASA-credited ones."""

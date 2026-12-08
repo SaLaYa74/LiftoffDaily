@@ -654,6 +654,17 @@ def reel_wow(out_dir, posted=None):
     return _queue_reel(out_dir, posted, QUEUE, "wow", "WOW", "liftoff/wow.py")
 
 
+def reel_roman(out_dir, posted=None):
+    """Dec 8 one-off (radar): Roman's first images went out Dec 7 (NASA release 26-101; NASASpaceflight, Spaceflight Now,
+    SpacePolicyOnline). Posts the Roman Milky Way core entry from the Wow queue while it's news, through Dec 9.
+    If it doesn't go out, it stays first in the queue for Saturday's Wow."""
+    from .wow import QUEUE
+    if datetime.now(ZoneInfo("America/Los_Angeles")).date() > date(2026, 12, 9):
+        raise NoContent("Roman first-light window is over (Saturday's Wow picks it up if it never posted)")
+    return _queue_reel(out_dir, posted, [w for w in QUEUE if w.key.startswith("roman-")], "wow", "FIRST LIGHT",
+                       "liftoff/wow.py")
+
+
 def reel_scale(out_dir, posted=None):
     """Nov 23 (Jarvis): size comparisons on a NASA photo (PLAYBOOK "mind-blown scale"), same pipeline and checks as Wow."""
     from .scale import QUEUE
@@ -670,7 +681,12 @@ def _queue_reel(out_dir, posted, queue, prefix, chip, where):
     rep = C.Report(key)
     rep.require(2 <= len(w.facts) <= 3, f"{prefix}: 2-3 fact beats", f"{len(w.facts)} beats")
     rep.require(bool(w.source), f"{prefix}: facts cite the release", "no source")
-    img = S.nasa_image(w.image[1]) if w.image[0] == "nasa" else S.esa_image(w.image[1], w.image[2])
+    if w.image[0] == "nasa":
+        img = S.nasa_image(w.image[1])
+    elif w.image[0] == "nasa_sci":
+        img = S.nasa_science_image(*w.image[1:])
+    else:
+        img = S.esa_image(w.image[1], w.image[2])
     C.credit(rep, img["credit"])
     credit = w.credit_as or img["credit"]
     beats = [Beat(K.hook(w.hook, w.hook_sub, chip=chip, layout=w.layout), 2.4)]
@@ -851,6 +867,7 @@ def reel_iss(out_dir, posted=None, now=None):
 
 
 BUILDERS["reel_wow"] = reel_wow
+BUILDERS["reel_roman"] = reel_roman
 BUILDERS["reel_scale"] = reel_scale
 BUILDERS["reel_launch_day"] = reel_launch_day
 BUILDERS["reel_sky_map"] = reel_sky_map

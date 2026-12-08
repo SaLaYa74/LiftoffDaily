@@ -1,0 +1,115 @@
+{
+  "subject": "launchrace-2026-w50",
+  "counts": {
+    "pass": 21,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "launches: LL2 total matches McDowell's log",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launches: SpaceX count matches McDowell's log",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launches: China count matches McDowell's log",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launches: Rocket Lab count matches McDowell's log",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launches: Russia count matches McDowell's log",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "launchrace-2026-w50_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags max",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: cites its source",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: credits the visual",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

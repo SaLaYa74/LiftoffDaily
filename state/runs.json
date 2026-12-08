@@ -1074,6 +1074,11 @@
     "detail": "no G2+ storm watch for tonight (2026-12-08)",
     "status": "skipped"
   },
+  "2026-12-08:aurora_pm": {
+    "at": "2026-12-08T13:00-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-08)",
+    "status": "skipped"
+  },
   "2026-12-08:iss_map": {
     "at": "2026-12-08T12:30-08:00",
     "detail": "Only 0 states get a bright pass tonight",

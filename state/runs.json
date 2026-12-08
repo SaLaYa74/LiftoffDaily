@@ -1080,9 +1080,9 @@
     "status": "skipped"
   },
   "2026-12-08:launch_race": {
-    "at": "2026-12-08T12:00-08:00",
-    "detail": "Data source temporarily unavailable (HTTP Error 502: Bad Gateway); will retry",
-    "status": "waiting"
+    "at": "2026-12-08T12:15-08:00",
+    "detail": "https://www.instagram.com/reel/Dgs16mQBNtO/",
+    "status": "posted"
   },
   "2026-12-08:lookup": {
     "at": "2026-12-08T11:00-08:00",

@@ -29,6 +29,16 @@
     "scheduled": "12:00",
     "trial": false
   },
+  "launchrace-2026-w50": {
+    "images": 1,
+    "job": "launch_race",
+    "media": "reel",
+    "media_id": "18123278404965871",
+    "permalink": "https://www.instagram.com/reel/Dgs16mQBNtO/",
+    "posted_at": "2026-12-08T20:17:32+00:00",
+    "scheduled": "12:00",
+    "trial": false
+  },
   "launchweek-2026-w46": {
     "images": 1,
     "job": "launch_week",

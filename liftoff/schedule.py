@@ -40,8 +40,6 @@ JOBS = [
     # nights with a bright pass over 12+ states, at most every 3 days (~2 a week).
     Job("iss_map",     "reel_iss",         EVERY_DAY, "12:30", live=True, note="Reel: space station over your state tonight (map with local times)"),
     Job("launch_race", "reel_launch_race", (TUE,), "12:00", live=True, note="Reel: launch race, every orbital launch this year by who launched it"),
-    # Dec 8 radar one-off: NASA's Roman first images (Dec 7). reel_roman idles after Dec 9; remove this line then.
-    Job("roman",       "reel_roman",       (TUE, WED), "14:00", live=True, note="Reel: Roman first light, Milky Way core (one-off)"),
     Job("wow_sat",     "reel_wow",         (SAT,), "10:00", live=True, note="Reel: telescope image + 3 facts (hand-checked queue in liftoff/wow.py)"),
     # Nov 20 (owner): the weekly launch roundup (~100 views) is retired for posts on the day of big launches
     # (Starship, Artemis, crewed, New Glenn, Falcon Heavy, NASA science). Morning check for today; afternoon check

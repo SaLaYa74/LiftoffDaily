@@ -1179,6 +1179,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-10:launch_day_pm": {
+    "at": "2026-12-10T16:00-08:00",
+    "detail": "No big launch in the next 21 hours.",
+    "status": "skipped"
+  },
   "2026-12-10:lookup": {
     "at": "2026-12-10T11:00-08:00",
     "detail": "no sky-event countdown due today",

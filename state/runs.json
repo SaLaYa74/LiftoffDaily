@@ -1198,5 +1198,10 @@
     "at": "2026-12-10T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",
     "status": "skipped"
+  },
+  "2026-12-11:launch_day_am": {
+    "at": "2026-12-11T07:00-08:00",
+    "detail": "No big launch in the next 21 hours.",
+    "status": "skipped"
   }
 }

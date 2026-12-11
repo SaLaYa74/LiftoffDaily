@@ -1204,6 +1204,11 @@
     "detail": "no G2+ storm watch for tonight (2026-12-11)",
     "status": "skipped"
   },
+  "2026-12-11:iss_map": {
+    "at": "2026-12-11T12:30-08:00",
+    "detail": "Only 0 states get a bright pass tonight",
+    "status": "skipped"
+  },
   "2026-12-11:launch_day_am": {
     "at": "2026-12-11T07:00-08:00",
     "detail": "No big launch in the next 21 hours.",

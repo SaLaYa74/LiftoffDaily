@@ -59,6 +59,16 @@
     "scheduled": "07:00",
     "trial": false
   },
+  "lookup-geminids-2026-1": {
+    "images": 1,
+    "job": "lookup",
+    "media": "reel",
+    "media_id": "18212550661333047",
+    "permalink": "https://www.instagram.com/reel/Dg3AjoAS1EX/",
+    "posted_at": "2026-12-12T19:02:53+00:00",
+    "scheduled": "11:00",
+    "trial": false
+  },
   "lookup-geminids-2026-14": {
     "images": 1,
     "job": "lookup",

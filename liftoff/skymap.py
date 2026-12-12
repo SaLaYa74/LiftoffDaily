@@ -14,6 +14,7 @@ a state clear on one model's word.
 Shapes: us-atlas 3.0.1 (ISC license, assets/us-atlas-LICENSE.txt), drawn by usmap.py.
 """
 import csv
+import http.client
 import os
 import re
 import time as _time
@@ -43,11 +44,12 @@ def centers():
 
 
 def _get(url, ttl_min, tries=3):
-    """api.weather.gov sometimes answers 500 for a moment; retry before giving up."""
+    """api.weather.gov sometimes answers 500 for a moment, and connections get reset mid-read
+    (ConnectionResetError, RemoteDisconnected); retry before giving up."""
     for k in range(tries):
         try:
             return S._fetch(url, ttl_min)
-        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError):
+        except (OSError, http.client.HTTPException):
             if k == tries - 1:
                 raise
             _time.sleep(2 + 3 * k)
@@ -113,7 +115,7 @@ def tonight(night, window, rep, now=None):
         try:
             nh, tz, nupd = nws_sky(c["lat"], c["lon"])
             mh, mupd = met_sky(c["lat"], c["lon"])
-        except (urllib.error.URLError, KeyError, ValueError) as e:
+        except (OSError, http.client.HTTPException, KeyError, ValueError) as e:
             return f, None, f"{type(e).__name__}: {e}"
         return f, (nh, tz, nupd, mh, mupd), ""
 

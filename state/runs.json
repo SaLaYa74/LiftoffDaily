@@ -1239,6 +1239,11 @@
     "detail": "no mapped meteor shower peaks tonight",
     "status": "skipped"
   },
+  "2026-12-12:aurora_am": {
+    "at": "2026-12-12T08:00-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-12)",
+    "status": "skipped"
+  },
   "2026-12-12:launch_day_am": {
     "at": "2026-12-12T07:00-08:00",
     "detail": "No big launch in the next 21 hours.",

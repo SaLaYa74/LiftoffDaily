@@ -129,6 +129,16 @@
     "scheduled": "12:00",
     "trial": false
   },
+  "skymap-geminids-2026": {
+    "images": 1,
+    "job": "skymap",
+    "media": "reel",
+    "media_id": "18151826425585771",
+    "permalink": "https://www.instagram.com/reel/Dg5Xmfvgptg/",
+    "posted_at": "2026-12-13T17:02:46+00:00",
+    "scheduled": "09:00",
+    "trial": false
+  },
   "wow-arp263-missing-partner": {
     "images": 1,
     "job": "wow_sat",

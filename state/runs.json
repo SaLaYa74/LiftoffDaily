@@ -1294,6 +1294,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-13:lookup": {
+    "at": "2026-12-13T11:00-08:00",
+    "detail": "no sky-event countdown due today",
+    "status": "skipped"
+  },
   "2026-12-13:skymap": {
     "at": "2026-12-13T09:00-08:00",
     "detail": "https://www.instagram.com/reel/Dg5Xmfvgptg/",

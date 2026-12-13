@@ -1,0 +1,1150 @@
+{
+  "subject": "skymap-geminids-2026",
+  "counts": {
+    "pass": 228,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "event: two independent sources",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: 50 states + DC",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AL both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AL NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AL MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AL every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AK both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AK NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AK MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AK every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AZ both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AZ NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AZ MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AZ every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AR both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AR NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AR MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: AR every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CO both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CO NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CO MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CO every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CT both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CT NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CT MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: CT every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DE both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DE NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DE MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DE every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DC both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DC NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DC MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: DC every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: FL both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: FL NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: FL MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: FL every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: GA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: GA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: GA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: GA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: HI both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: HI NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: HI MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: HI every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ID both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ID NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ID MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ID every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IL both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IL NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IL MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IL every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IN both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IN NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IN MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IN every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: IA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KS both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KS NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KS MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KS every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KY both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KY NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KY MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: KY every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: LA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: LA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: LA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: LA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ME both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ME NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ME MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ME every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MD both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MD NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MD MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MD every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MI both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MI NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MI MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MI every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MN both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MN NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MN MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MN every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MS both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MS NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MS MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MS every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MO both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MO NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MO MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MO every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MT both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MT NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MT MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: MT every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NE both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NE NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NE MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NE every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NV both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NV NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NV MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NV every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NH both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NH NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NH MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NH every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NJ both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NJ NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NJ MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NJ every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NM both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NM NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NM MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NM every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NY both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NY NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NY MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NY every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NC both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NC NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NC MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: NC every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ND both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ND NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ND MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: ND every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OH both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OH NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OH MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OH every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OK both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OK NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OK MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OK every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OR both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OR NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OR MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: OR every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: PA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: PA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: PA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: PA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: RI both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: RI NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: RI MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: RI every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SC both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SC NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SC MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SC every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SD both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SD NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SD MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: SD every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TN both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TN NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TN MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TN every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TX both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TX NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TX MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: TX every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: UT both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: UT NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: UT MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: UT every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VT both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VT NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VT MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VT every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: VA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WA both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WA NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WA MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WA every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WV both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WV NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WV MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WV every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WI both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WI NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WI MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WI every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WY both forecasts loaded",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WY NWS forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WY MET Norway forecast is fresh",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: WY every hour of the window covered by both",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: a forecast for every state",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap: the two forecasts mostly agree",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: USNO new moon found",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: lit %: two sources agree",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: waxing/waning agrees with USNO",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: lit fraction in range",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "skymap-geminids-2026_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags max",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: cites its source",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: credits the visual",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

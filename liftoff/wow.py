@@ -220,4 +220,23 @@ QUEUE = [
          "temporary: as a bar becomes more massive, it can itself become unstable."),
         "ESA/Hubble Picture of the Month potm2611a (Nov 24, 2026)",
         "#hubble #space #galaxies #milkyway #astronomy"),
+    # ---- added 2026-12-14 (Jarvis weekly review, queue was at 3): ESA/Hubble potm2610a (Nov 5, 2026). Every fact is
+    # from the release text: M30, about 27,500 light-years away in Capricornus; a globular cluster (tens of thousands to
+    # millions of stars); globular clusters' ages estimated at 11.5-13.5 billion years (said of clusters in general, so
+    # "clusters like it"); M30 orbits opposite to the way our galaxy spins, which "may mean" it was captured.
+    # (Webb's Dec 3 Carina picture was tried first and dropped: its only large file is 383 megapixels.)
+    Wow("m30-wrong-way-cluster", ("esa", "https://esahubble.org/images/potm2610a/", "Lessons from a stellar instructor"),
+        "These stars may not be *from our galaxy*", "Hubble's view of star cluster M30",
+        (("About *27,500* light-years away", "A globular cluster in Capricornus", "WHERE"),
+         ("Clusters like it are *ancient*", "Estimated 11.5-13.5 billion years old", "LOOK CLOSER"),
+         ("It orbits *the wrong way*", "Against our galaxy's spin: maybe captured", "WAIT, WHAT?")),
+        "Send this to someone who loves *a good mystery*",
+        ("This is Messier 30 (M30), a globular cluster about 27,500 light-years away in the constellation Capricornus. "
+         "Globular clusters are roughly spherical swarms of tens of thousands to millions of stars.",
+         "They're ancient: astronomers estimate globular clusters are 11.5 to 13.5 billion years old, so some are nearly "
+         "as old as the Universe itself.",
+         "The twist: M30 and many other globular clusters orbit in the opposite direction to the way the Milky Way "
+         "spins. That may mean they didn't form in our galaxy at all, but were captured by it long ago."),
+        "ESA/Hubble Picture of the Month potm2610a (Nov 5, 2026)",
+        "#hubble #space #stars #milkyway #astronomy"),
 ]

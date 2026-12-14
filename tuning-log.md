@@ -192,3 +192,22 @@ Berenices, one of 1,000+ Virgo Cluster galaxies, closely resembles a face-on Mil
 a bar, bars may be temporary). Test build: 19/19 checks pass; frames fit with no overflow.
 **Sky queue:** stocked through the Quadrantids (Jan 3) and the Dec 23 supermoon; nothing major again until April.
 **Watch:** Geminids map Sun Dec 13. Keep-or-cut review Thu Dec 17 stays as agreed.
+
+## 2026-12-14 (Mon, Jarvis weekly review: queue upkeep + a bug fix)
+
+**Numbers:** followers **13** (12 a week ago). 7 days: launch race 141 views, Geminids sky map 137 (1 day old), Look Up
+135 / 2 shares, Wow 126 and 36. 30 days: every format averages 82-122 reach, 2-5 s watch. Still the ~100 test audience.
+**Health:** no errors or blocks; daily skips are expected (no storm watch, no big launch, no bright ISS pass).
+
+**Fixed (sources.py):** ESA/Webb and ESA/Hubble reuse picture ids (both have a "potm2611a"), and esa_image cached the
+download under the bare file name. A test build of Webb's Dec 3 Carina picture came out with Hubble's NGC 4394 galaxy
+(cached Dec 7) under a Carina caption. Cache names now carry the site (esawebb_/esahubble_). Checked: no posted Wow
+used a colliding id.
+**Queue:** Wow was at 3 unposted (rule: 4). Webb's Carina picture was dropped (its only large file is 383 megapixels,
+too big to render). Added `m30-wrong-way-cluster` (ESA/Hubble potm2610a, Nov 5, 2026): 27,500 light-years, Capricornus,
+globular clusters 11.5-13.5 billion years old (said as "clusters like it"), M30 orbits against the galaxy's spin so it
+"may" have been captured. Test build: 0 blocking; frames fit, image is M30. Sky queue unchanged (supermoon Dec 23,
+Quadrantids Jan 3; nothing major until April).
+
+**Watch Thu Dec 17:** the agreed keep-or-cut review. The Geminids map is at 137 views after a day and followers are flat,
+so the cut (keep skymap, aurora, launch_day, lookup; retire scale_tue and wow_sat) is likely.

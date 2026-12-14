@@ -286,7 +286,10 @@ def esa_image(page_url, expected_title):
     big = re.search(r"https://cdn\.esa(?:webb|hubble)\.org/archives/images/large/[\w-]+\.jpg", page)
     if not big:
         raise ValueError(f"{page_url}: no large JPEG")
-    path = os.path.join(ROOT, "assets", "cache", os.path.basename(big.group(0)))
+    # Dec 14 (Jarvis): cache name includes the site. ESA/Webb and ESA/Hubble reuse the same ids (both have a
+    # "potm2611a"), so a bare file name served Hubble's NGC 4394 for Webb's Carina picture in a test build.
+    site = re.search(r"cdn\.(esawebb|esahubble)\.org", big.group(0)).group(1)
+    path = os.path.join(ROOT, "assets", "cache", f"{site}_{os.path.basename(big.group(0))}")
     if not os.path.exists(path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "wb") as f:

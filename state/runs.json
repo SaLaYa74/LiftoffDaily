@@ -1374,6 +1374,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-15:launch_race": {
+    "at": "2026-12-15T12:00-08:00",
+    "detail": "Data source temporarily unavailable (The read operation timed out); will retry",
+    "status": "waiting"
+  },
   "2026-12-15:lookup": {
     "at": "2026-12-15T11:00-08:00",
     "detail": "no sky-event countdown due today",

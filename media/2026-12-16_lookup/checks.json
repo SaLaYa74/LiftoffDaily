@@ -1,0 +1,120 @@
+{
+  "subject": "lookup supermoon-2026-12 1 week",
+  "counts": {
+    "pass": 22,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "event: two independent sources",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "event: countdown wording matches the date",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: USNO full moon on the event night (ET)",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: distance plausible",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "moon: every full moon of the year from USNO",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "image: rights-clean credit",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "lookup-supermoon-2026-12-7_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags max",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: cites its source",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: credits the visual",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

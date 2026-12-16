@@ -1420,8 +1420,8 @@
     "status": "skipped"
   },
   "2026-12-16:iss_map": {
-    "at": "2026-12-16T13:00-08:00",
-    "detail": "Data source temporarily unavailable (<urlopen error timed out>); will retry",
+    "at": "2026-12-16T13:15-08:00",
+    "detail": "Station pass checks failed: 447 vectors",
     "status": "waiting"
   },
   "2026-12-16:launch_day_am": {

@@ -129,6 +129,16 @@
     "scheduled": "11:00",
     "trial": false
   },
+  "lookup-supermoon-2026-12-7": {
+    "images": 1,
+    "job": "lookup",
+    "media": "reel",
+    "media_id": "18441065596149840",
+    "permalink": "https://www.instagram.com/reel/DhBTvK0TIUA/",
+    "posted_at": "2026-12-16T19:02:56+00:00",
+    "scheduled": "11:00",
+    "trial": false
+  },
   "scale-sun-million-earths": {
     "images": 1,
     "job": "scale_tue",

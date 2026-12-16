@@ -1420,7 +1420,7 @@
     "status": "skipped"
   },
   "2026-12-16:iss_map": {
-    "at": "2026-12-16T14:15-08:00",
+    "at": "2026-12-16T14:30-08:00",
     "detail": "Station pass checks failed: 447 vectors; 2026-12-17 20:00:00+00:00 vs 2026-12-16",
     "status": "waiting"
   },

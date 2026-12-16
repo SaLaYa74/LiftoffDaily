@@ -1414,9 +1414,14 @@
     "detail": "no G2+ storm watch for tonight (2026-12-16)",
     "status": "skipped"
   },
+  "2026-12-16:aurora_pm": {
+    "at": "2026-12-16T13:00-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-16)",
+    "status": "skipped"
+  },
   "2026-12-16:iss_map": {
-    "at": "2026-12-16T12:45-08:00",
-    "detail": "Station pass checks failed: 447 vectors",
+    "at": "2026-12-16T13:00-08:00",
+    "detail": "Data source temporarily unavailable (<urlopen error timed out>); will retry",
     "status": "waiting"
   },
   "2026-12-16:launch_day_am": {

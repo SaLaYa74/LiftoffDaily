@@ -1414,6 +1414,11 @@
     "detail": "no G2+ storm watch for tonight (2026-12-16)",
     "status": "skipped"
   },
+  "2026-12-16:aurora_eve": {
+    "at": "2026-12-16T16:30-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-16)",
+    "status": "skipped"
+  },
   "2026-12-16:aurora_pm": {
     "at": "2026-12-16T13:00-08:00",
     "detail": "no G2+ storm watch for tonight (2026-12-16)",

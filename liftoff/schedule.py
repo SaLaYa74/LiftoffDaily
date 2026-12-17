@@ -39,8 +39,12 @@ JOBS = [
     # Nov 29: space station over your state tonight (CelesTrak + NASA ephemeris must agree). Checks daily, posts only on
     # nights with a bright pass over 12+ states, at most every 3 days (~2 a week).
     Job("iss_map",     "reel_iss",         EVERY_DAY, "12:30", live=True, note="Reel: space station over your state tonight (map with local times)"),
-    Job("launch_race", "reel_launch_race", (TUE,), "12:00", live=True, note="Reel: launch race, every orbital launch this year by who launched it"),
-    Job("wow_sat",     "reel_wow",         (SAT,), "10:00", live=True, note="Reel: telescope image + 3 facts (hand-checked queue in liftoff/wow.py)"),
+    # Dec 17 (Jarvis, the keep-or-cut rule the owner approved Nov 24): the Geminids map got 138 views (rule: ~1,000)
+    # and followers stayed flat (13), so Liftoff drops to big moments only. The two weekly calendar formats are
+    # retired: launch_race (took Scale's Tuesday slot; 3 posts, 145 avg views, 0 shares) and wow_sat (5 posts, 90 avg
+    # views). Builders kept. Event-driven jobs stay: skymap, lookup, aurora_*, iss_map, launch_day_*.
+    # Job("launch_race", "reel_launch_race", (TUE,), "12:00", live=True, note="Reel: launch race, every orbital launch this year by who launched it"),
+    # Job("wow_sat",     "reel_wow",         (SAT,), "10:00", live=True, note="Reel: telescope image + 3 facts (hand-checked queue in liftoff/wow.py)"),
     # Nov 20 (owner): the weekly launch roundup (~100 views) is retired for posts on the day of big launches
     # (Starship, Artemis, crewed, New Glenn, Falcon Heavy, NASA science). Morning check for today; afternoon check
     # catches overnight and early-morning launches. Idles on days with nothing big.

@@ -211,3 +211,21 @@ Quadrantids Jan 3; nothing major until April).
 
 **Watch Thu Dec 17:** the agreed keep-or-cut review. The Geminids map is at 137 views after a day and followers are flat,
 so the cut (keep skymap, aurora, launch_day, lookup; retire scale_tue and wow_sat) is likely.
+
+## 2026-12-17 (Thu, Jarvis check-in: the Dec 17 keep-or-cut review)
+
+**Numbers:** followers **13** (13 on Mon, 8 on Nov 23). 4 days: launch race 135 views / 106 reach / 5.5 s watch, Look Up
+118 / 104 / 1 share. 30 days, every format still sits at the ~100 test audience: launch race 145 avg views (3 posts),
+Geminids sky map 138 (the test post), Look Up 137 (4 posts, ~1.2 shares each, the only format with shares), ISS map 116,
+Wow 90 (5 posts), Scale 43. Account reach 258 in 28 days.
+**Health:** no errors or blocks. Skips are expected: no G2+ storm watch, no big launch, no evening ISS pass over 12+
+states since Nov 30 (Dec 16's ISS check ran at 3pm instead of 12:30, after the 3pm cutoff; the Mac was likely asleep).
+
+**Changed (the rule the owner approved Nov 24):** the Geminids map stayed far under ~1,000 views and followers didn't
+jump, so Liftoff is cut to big moments only. In schedule.py, `launch_race` (it took Scale's Tuesday slot on Nov 29) and
+`wow_sat` are commented out with a dated note; builders and the Wow queue are kept. Still live: skymap, lookup,
+aurora_am/pm/eve, iss_map, launch_day_am/pm (all idle unless something is due). `autopost.py --list` shows those 8.
+Expect ~1-3 posts a week now (Dec 23 supermoon countdown, Quadrantids map Jan 3, aurora/launch/ISS when they happen).
+
+**Watch:** Dec 23 supermoon + Quadrantids map (Jan 3). Wow queue upkeep is no longer needed while wow_sat is off;
+sky queue still needs stocking ~8 weeks ahead (next major shower: Lyrids, April).

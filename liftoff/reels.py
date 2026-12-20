@@ -873,3 +873,11 @@ BUILDERS["reel_launch_day"] = reel_launch_day
 BUILDERS["reel_sky_map"] = reel_sky_map
 BUILDERS["reel_launch_race"] = reel_launch_race
 BUILDERS["reel_iss"] = reel_iss
+
+
+def _starship_catch(out_dir, posted=None, now=None):
+    from .outcome import reel_starship_catch          # imported here: outcome.py uses this module's helpers
+    return reel_starship_catch(out_dir, posted, now)
+
+
+BUILDERS["reel_starship_catch"] = _starship_catch

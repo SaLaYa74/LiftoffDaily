@@ -1590,7 +1590,7 @@
     "status": "skipped"
   },
   "2026-12-20:starship_catch": {
-    "at": "2026-12-20T12:00-08:00",
+    "at": "2026-12-20T12:08-08:00",
     "detail": "Not launched yet.",
     "status": "waiting"
   }

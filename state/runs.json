@@ -1579,9 +1579,19 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-20:lookup": {
+    "at": "2026-12-20T11:00-08:00",
+    "detail": "no sky-event countdown due today",
+    "status": "skipped"
+  },
   "2026-12-20:skymap": {
     "at": "2026-12-20T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",
     "status": "skipped"
+  },
+  "2026-12-20:starship_catch": {
+    "at": "2026-12-20T11:00-08:00",
+    "detail": "Not launched yet.",
+    "status": "waiting"
   }
 }

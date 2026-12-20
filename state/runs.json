@@ -1574,6 +1574,11 @@
     "detail": "no G2+ storm watch for tonight (2026-12-20)",
     "status": "skipped"
   },
+  "2026-12-20:aurora_pm": {
+    "at": "2026-12-20T13:00-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-20)",
+    "status": "skipped"
+  },
   "2026-12-20:iss_map": {
     "at": "2026-12-20T12:30-08:00",
     "detail": "Only 0 states get a bright pass tonight",
@@ -1595,8 +1600,8 @@
     "status": "skipped"
   },
   "2026-12-20:starship_catch": {
-    "at": "2026-12-20T12:46-08:00",
-    "detail": "Not launched yet.",
-    "status": "waiting"
+    "at": "2026-12-20T13:00-08:00",
+    "detail": "Starship Flight 16 isn't flying today.",
+    "status": "skipped"
   }
 }

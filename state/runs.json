@@ -1549,6 +1549,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-19:launch_day_pm": {
+    "at": "2026-12-19T16:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhJkcVZBJrB/",
+    "status": "posted"
+  },
   "2026-12-19:lookup": {
     "at": "2026-12-19T11:00-08:00",
     "detail": "no sky-event countdown due today",

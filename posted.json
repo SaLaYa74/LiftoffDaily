@@ -179,6 +179,16 @@
     "scheduled": "09:00",
     "trial": false
   },
+  "starship-16-booster": {
+    "images": 1,
+    "job": "starship_catch",
+    "media": "reel",
+    "media_id": "18102920903428100",
+    "permalink": "https://www.instagram.com/reel/DhOnEISTI-S/",
+    "posted_at": "2026-12-21T23:01:58+00:00",
+    "scheduled": "11:00",
+    "trial": false
+  },
   "wow-arp263-missing-partner": {
     "images": 1,
     "job": "wow_sat",

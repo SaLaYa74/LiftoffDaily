@@ -1613,5 +1613,10 @@
     "at": "2026-12-20T13:00-08:00",
     "detail": "Starship Flight 16 isn't flying today.",
     "status": "skipped"
+  },
+  "2026-12-21:launch_day_am": {
+    "at": "2026-12-21T07:00-08:00",
+    "detail": "No big launch in the next 21 hours.",
+    "status": "skipped"
   }
 }

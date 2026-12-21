@@ -492,6 +492,18 @@ def _desc(l, limit=150):
     return first + "." if 20 <= len(first) <= limit else ""
 
 
+def _launch_key(l, posted):
+    """The post key for a launch, or None if it's already covered. A launch that slips after its launch-day Reel gets one
+    corrected Reel (Dec 21: Starship Flight 16 scrubbed Dec 20, and the live Reel still said Dec 20)."""
+    key = f"launchday-{l['id']}"
+    first = posted.get(key)
+    if not first:
+        return key
+    # We only post within 21 hours of liftoff, so a liftoff later than that (plus slack for same-day delays) has moved.
+    slipped = l["net"] > datetime.fromisoformat(first["posted_at"]) + timedelta(hours=21 + 3)
+    return f"{key}-newdate" if slipped and f"{key}-newdate" not in posted else None
+
+
 def reel_launch_day(out_dir, posted=None, now=None):
     posted = posted or {}
     now = now or datetime.now(timezone.utc)
@@ -499,11 +511,12 @@ def reel_launch_day(out_dir, posted=None, now=None):
     every = S.launches(limit=30)
     big = [l for l in every if l["net"] and now + timedelta(minutes=45) <= l["net"] <= now + timedelta(hours=21)
            and l["status"] in ("Go", "TBC") and l["precision"] in ("Second", "Minute") and _day_score(l) >= BIG_LAUNCH
-           and f"launchday-{l['id']}" not in posted]
+           and _launch_key(l, posted)]
     if not big:
         raise NoContent("No big launch in the next 21 hours.")
     l = max(big, key=lambda x: (_day_score(x), -x["net"].timestamp()))
-    key = f"launchday-{l['id']}"
+    key = _launch_key(l, posted)
+    moved = key.endswith("-newdate")
     rll = S.launches_rll()
     match = S.rll_match(l, rll)
     if not match:
@@ -528,7 +541,7 @@ def reel_launch_day(out_dir, posted=None, now=None):
     desc = _desc(l)
     lay = "low"
     beats = [
-        Beat(K.hook(f"*{head}* launches {when}", sub, chip="LAUNCH DAY", layout=lay), 2.4),
+        Beat(K.hook(f"*{head}* launches {when}", sub, chip="NEW DATE" if moved else "LAUNCH DAY", layout=lay), 2.4),
         Beat(K.line(f"Liftoff *{clock(pt, 'PT')}*", sub=f"{clock(et, 'ET')} · {l['location'].split(',')[0]}",
                     chip="SET A REMINDER", layout=lay), 2.3),
     ]
@@ -548,6 +561,7 @@ def reel_launch_day(out_dir, posted=None, now=None):
     tag = {"SpaceX": "#spacex", "Blue Origin": "#blueorigin", "NASA": "#nasa"}.get(l["provider"], "#launchday")
     caption = "\n".join([
         f"🚀 {head} launches {when}" + (f" on {rocket}." if head != rocket else (f": {mission}." if mission else ".")),
+        *(["", "Update: this launch moved after our last post. Here's the new time."] if moved else []),
         "",
         f"Liftoff: {clock(pt, 'PT')} / {clock(et, 'ET')} ({et:%A, %b} {et.day}) from {l['location']}.",
         *(["", desc] if desc else []),

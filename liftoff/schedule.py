@@ -49,6 +49,7 @@ JOBS = [
     # (Starship, Artemis, crewed, New Glenn, Falcon Heavy, NASA science). Morning check for today; afternoon check
     # catches overnight and early-morning launches. Idles on days with nothing big.
     Job("launch_day_am", "reel_launch_day", EVERY_DAY, "07:00", live=True, note="Reel: big launch today (LL2 + RocketLaunch.live)"),
+    Job("launch_day_mid", "reel_launch_day", EVERY_DAY, "08:30", live=True, note="Reel: launch that firmed up or moved to today after 7am"),
     Job("launch_day_pm", "reel_launch_day", EVERY_DAY, "16:00", live=True, note="Reel: big launch tonight / early tomorrow"),
     # Dec 20 (Jarvis): Starship Flight 16 tries to catch the booster (launch day) and the ship (~22 hours later). Posts
     # each catch only once LL2 and a second source confirm it; posts nothing for any other result. If the launch slips,

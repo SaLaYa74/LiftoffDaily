@@ -1,0 +1,115 @@
+{
+  "subject": "starship booster catch",
+  "counts": {
+    "pass": 21,
+    "warn": 0,
+    "block": 0
+  },
+  "checks": [
+    {
+      "status": "pass",
+      "check": "flight: LL2 entry is the right flight",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "flight: LL2 doesn't call the launch a failure",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "booster: LL2 says landed at Starbase",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "ship: LL2 says landed at Starbase",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "catch: confirmed by a second source",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster.mp4: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster.mp4: file size",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster.mp4: duration",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster.mp4: 1080x1920",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster.mp4: has audio",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster.mp4: H.264 video",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster_cover.jpg: rendered",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster_cover.jpg: dimensions",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster_cover.jpg: not empty",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "starship-16-booster_cover.jpg: has visible content",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: length",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: 5 hashtags max",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: cites its source",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: credits the visual",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: brand language",
+      "detail": ""
+    },
+    {
+      "status": "pass",
+      "check": "caption: no missing values",
+      "detail": ""
+    }
+  ]
+}

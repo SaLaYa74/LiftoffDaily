@@ -1629,9 +1629,19 @@
     "detail": "https://www.instagram.com/reel/DhN6fBUiHIV/",
     "status": "posted"
   },
+  "2026-12-21:lookup": {
+    "at": "2026-12-21T11:00-08:00",
+    "detail": "no sky-event countdown due today",
+    "status": "skipped"
+  },
   "2026-12-21:skymap": {
     "at": "2026-12-21T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",
     "status": "skipped"
+  },
+  "2026-12-21:starship_catch": {
+    "at": "2026-12-21T11:00-08:00",
+    "detail": "Not launched yet.",
+    "status": "waiting"
   }
 }

@@ -1650,7 +1650,7 @@
     "status": "skipped"
   },
   "2026-12-21:starship_catch": {
-    "at": "2026-12-21T14:30-08:00",
+    "at": "2026-12-21T14:45-08:00",
     "detail": "LL2 says the booster catch worked; waiting for a second source.",
     "status": "waiting"
   }

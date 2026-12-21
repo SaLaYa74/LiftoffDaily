@@ -229,3 +229,11 @@ Expect ~1-3 posts a week now (Dec 23 supermoon countdown, Quadrantids map Jan 3,
 
 **Watch:** Dec 23 supermoon + Quadrantids map (Jan 3). Wow queue upkeep is no longer needed while wow_sat is off;
 sky queue still needs stocking ~8 weeks ahead (next major shower: Lyrids, April).
+
+## 2026-12-21 (Mon, Jarvis weekly review: no changes)
+
+**Numbers:** followers **13** (flat). 7 days: launch race 136 views, Look Up 120 / 1 share, Starship launch day (Sat) 72 / 2 shares /
+2 comments, today's "new date" Reel 12 after an hour. Still the ~100 test audience.
+**Health:** no errors or blocks. Supermoon "tonight" Reel test-built for Wed Dec 23: 22 checks, 0 blocking; USNO is up.
+**Not changed:** big-moments-only started Dec 17. Sky queue: supermoon Dec 23, Quadrantids Jan 3; nothing major until April.
+**Watch:** Starship catch Reels (today / Tue), supermoon Wed. Delete starship_catch 60 hours after liftoff.

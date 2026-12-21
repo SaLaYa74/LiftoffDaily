@@ -1628,5 +1628,10 @@
     "at": "2026-12-21T08:30-08:00",
     "detail": "https://www.instagram.com/reel/DhN6fBUiHIV/",
     "status": "posted"
+  },
+  "2026-12-21:skymap": {
+    "at": "2026-12-21T09:00-08:00",
+    "detail": "no mapped meteor shower peaks tonight",
+    "status": "skipped"
   }
 }

@@ -1700,7 +1700,7 @@
     "status": "skipped"
   },
   "2026-12-22:starship_catch": {
-    "at": "2026-12-22T13:30-08:00",
+    "at": "2026-12-22T13:31-08:00",
     "detail": "LL2 says the both catch worked; waiting for a second source.",
     "status": "waiting"
   }

@@ -1690,7 +1690,7 @@
     "status": "skipped"
   },
   "2026-12-22:starship_catch": {
-    "at": "2026-12-22T11:30-08:00",
+    "at": "2026-12-22T11:45-08:00",
     "detail": "Waiting for the ship's landing.",
     "status": "waiting"
   }

@@ -1690,8 +1690,8 @@
     "status": "skipped"
   },
   "2026-12-22:starship_catch": {
-    "at": "2026-12-22T11:45-08:00",
-    "detail": "Waiting for the ship's landing.",
+    "at": "2026-12-22T12:00-08:00",
+    "detail": "LL2 says the both catch worked; waiting for a second source.",
     "status": "waiting"
   }
 }

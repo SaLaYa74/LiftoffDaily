@@ -1723,5 +1723,10 @@
     "at": "2026-12-23T07:00-08:00",
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
+  },
+  "2026-12-23:launch_day_mid": {
+    "at": "2026-12-23T08:30-08:00",
+    "detail": "No big launch in the next 21 hours.",
+    "status": "skipped"
   }
 }

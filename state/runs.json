@@ -1713,5 +1713,10 @@
     "at": "2026-12-22T22:00-08:00",
     "detail": "LL2 says the both catch worked; waiting for a second source.",
     "status": "skipped"
+  },
+  "2026-12-23:launch_day_am": {
+    "at": "2026-12-23T07:00-08:00",
+    "detail": "No big launch in the next 21 hours.",
+    "status": "skipped"
   }
 }

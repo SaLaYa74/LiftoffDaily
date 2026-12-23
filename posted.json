@@ -149,6 +149,16 @@
     "scheduled": "11:00",
     "trial": false
   },
+  "lookup-supermoon-2026-12-0": {
+    "images": 1,
+    "job": "lookup",
+    "media": "reel",
+    "media_id": "18365365525223984",
+    "permalink": "https://www.instagram.com/reel/DhTVMzcNGoN/",
+    "posted_at": "2026-12-23T19:02:00+00:00",
+    "scheduled": "11:00",
+    "trial": false
+  },
   "lookup-supermoon-2026-12-7": {
     "images": 1,
     "job": "lookup",

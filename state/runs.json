@@ -1729,9 +1729,19 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-23:lookup": {
+    "at": "2026-12-23T11:00-08:00",
+    "detail": "https://www.instagram.com/reel/DhTVMzcNGoN/",
+    "status": "posted"
+  },
   "2026-12-23:skymap": {
     "at": "2026-12-23T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",
     "status": "skipped"
+  },
+  "2026-12-23:starship_catch": {
+    "at": "2026-12-23T11:00-08:00",
+    "detail": "LL2 says the both catch worked; waiting for a second source.",
+    "status": "waiting"
   }
 }

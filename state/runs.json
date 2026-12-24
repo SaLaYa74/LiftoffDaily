@@ -1739,6 +1739,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-23:launch_day_pm": {
+    "at": "2026-12-23T16:00-08:00",
+    "detail": "No big launch in the next 21 hours.",
+    "status": "skipped"
+  },
   "2026-12-23:lookup": {
     "at": "2026-12-23T11:00-08:00",
     "detail": "https://www.instagram.com/reel/DhTVMzcNGoN/",
@@ -1750,7 +1755,7 @@
     "status": "skipped"
   },
   "2026-12-23:starship_catch": {
-    "at": "2026-12-23T15:45-08:00",
+    "at": "2026-12-23T16:00-08:00",
     "detail": "LL2 says the both catch worked; waiting for a second source.",
     "status": "waiting"
   }

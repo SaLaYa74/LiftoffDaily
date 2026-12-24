@@ -1764,6 +1764,11 @@
     "detail": "LL2 says the both catch worked; waiting for a second source.",
     "status": "skipped"
   },
+  "2026-12-24:aurora_am": {
+    "at": "2026-12-24T08:00-08:00",
+    "detail": "no G2+ storm watch for tonight (2026-12-24)",
+    "status": "skipped"
+  },
   "2026-12-24:launch_day_am": {
     "at": "2026-12-24T07:00-08:00",
     "detail": "No big launch in the next 21 hours.",

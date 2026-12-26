@@ -1879,9 +1879,19 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-26:lookup": {
+    "at": "2026-12-26T11:00-08:00",
+    "detail": "no sky-event countdown due today",
+    "status": "skipped"
+  },
   "2026-12-26:skymap": {
     "at": "2026-12-26T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",
+    "status": "skipped"
+  },
+  "2026-12-26:starship_catch": {
+    "at": "2026-12-26T11:00-08:00",
+    "detail": "Starship Flight 16 isn't flying today.",
     "status": "skipped"
   }
 }

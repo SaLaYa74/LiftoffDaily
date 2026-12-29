@@ -237,3 +237,12 @@ sky queue still needs stocking ~8 weeks ahead (next major shower: Lyrids, April)
 **Health:** no errors or blocks. Supermoon "tonight" Reel test-built for Wed Dec 23: 22 checks, 0 blocking; USNO is up.
 **Not changed:** big-moments-only started Dec 17. Sky queue: supermoon Dec 23, Quadrantids Jan 3; nothing major until April.
 **Watch:** Starship catch Reels (today / Tue), supermoon Wed. Delete starship_catch 60 hours after liftoff.
+
+## 2026-12-29 (Tue; Monday's Jarvis weekly review, run a day late: no changes)
+
+**Numbers:** followers **13** (flat for two weeks). 7 days: supermoon "tonight" (Wed) 148 views, Quadrantids countdown (Sun) 151, 1 save and 1 share
+each. Account reach 244. Still the ~100 test audience.
+**Health:** no errors or blocks. The radar retired the finished Starship job; the ship catch never got its second source, so it wasn't posted.
+**Not changed:** big-moments-only since Dec 17. Wow upkeep stays off while wow_sat is off.
+**Watch:** Quadrantids map Sun Jan 3. On Dec 29 its two forecasts agreed on only 28 states, which blocks the post; they usually get closer nearer the
+night. Nothing is queued in sky.py after Jan 3: Mars at its closest (Feb 2027) needs a new "planet" kind, worth deciding on at a January review.

@@ -2074,6 +2074,11 @@
     "detail": "No big launch in the next 21 hours.",
     "status": "skipped"
   },
+  "2026-12-30:lookup": {
+    "at": "2026-12-30T11:00-08:00",
+    "detail": "no sky-event countdown due today",
+    "status": "skipped"
+  },
   "2026-12-30:skymap": {
     "at": "2026-12-30T09:00-08:00",
     "detail": "no mapped meteor shower peaks tonight",

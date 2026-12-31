@@ -251,6 +251,8 @@ night. Nothing is queued in sky.py after Jan 3: Mars at its closest (Feb 2027) n
 
 **Numbers:** followers **13** (flat). One post in 4 days: the Quadrantids countdown (Sun), 154 views / 125 reach / 1 save / 1 share / 3.9 s watch.
 **Health:** no errors or blocks. Skips are expected: no storm watch, no big launch, no bright ISS pass.
+**Fixed (render.py, all three repos):** every frame fetched its fonts from Google again, and a SharpCharts test build came out in Arial and Times
+with nothing noticing. Fonts are now downloaded once per run and built into the page; if they can't load, the build stops and the next run tries again.
 **Tooling:** insights.py asks for six numbers at once instead of one, so reports take seconds.
 **Watch:** Quadrantids map Sun Jan 3. The two forecasts agreed on only 29 states on last night's radar check, which blocks the post; they get re-read that
 morning. After Jan 3 sky.py has nothing queued, so Monday's review should decide on a "planet" kind for Mars (Feb 2027).

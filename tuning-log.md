@@ -246,3 +246,11 @@ each. Account reach 244. Still the ~100 test audience.
 **Not changed:** big-moments-only since Dec 17. Wow upkeep stays off while wow_sat is off.
 **Watch:** Quadrantids map Sun Jan 3. On Dec 29 its two forecasts agreed on only 28 states, which blocks the post; they usually get closer nearer the
 night. Nothing is queued in sky.py after Jan 3: Mars at its closest (Feb 2027) needs a new "planet" kind, worth deciding on at a January review.
+
+## 2026-12-31 (Thu, Jarvis check-in: no changes to posts)
+
+**Numbers:** followers **13** (flat). One post in 4 days: the Quadrantids countdown (Sun), 154 views / 125 reach / 1 save / 1 share / 3.9 s watch.
+**Health:** no errors or blocks. Skips are expected: no storm watch, no big launch, no bright ISS pass.
+**Tooling:** insights.py asks for six numbers at once instead of one, so reports take seconds.
+**Watch:** Quadrantids map Sun Jan 3. The two forecasts agreed on only 29 states on last night's radar check, which blocks the post; they get re-read that
+morning. After Jan 3 sky.py has nothing queued, so Monday's review should decide on a "planet" kind for Mars (Feb 2027).

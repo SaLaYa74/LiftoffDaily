@@ -2154,6 +2154,11 @@
     "detail": "no G2+ storm watch for tonight (2027-01-01)",
     "status": "skipped"
   },
+  "2027-01-01:iss_map": {
+    "at": "2027-01-01T12:30-08:00",
+    "detail": "Only 0 states get a bright pass tonight",
+    "status": "skipped"
+  },
   "2027-01-01:launch_day_am": {
     "at": "2027-01-01T07:00-08:00",
     "detail": "No big launch in the next 21 hours.",
